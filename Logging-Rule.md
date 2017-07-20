@@ -1,7 +1,7 @@
-# Logging library
+## Logging library
 This system using the slf4j + logback.
 
-# Log Level Baseline
+## Log Level Baseline
 Trace : Not used now.
 Debug : Output of outer system or user input.
 Info : User main operations or events
